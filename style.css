@@ -342,7 +342,7 @@ input[type="checkbox"]:focus-visible + .checkbox-label .custom-checkbox {
   }
   .form-row {
     grid-template-columns: 1fr;
-    gap: 0;
+    gap: 16px; /* Added spacing between stacked items */
   }
   .toast {
     width: calc(100% - 40px);
